@@ -1,1 +1,1 @@
-Comprehensive EDA and Inferential Analysis 
+**Comprehensive EDA and Inferential Analysis**
